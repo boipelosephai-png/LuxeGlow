@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewpoint" content="width=device-width,initial-scale=1.0">
+<title>LuxeGlow Beauty Studio</title>
+<style>
+    /* ================GENERAL STYLING============*/
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background-color: #F6E6EA;
+        color: #333333;
+    }
+    /*====================HEADER======================*/
+    header{
+        background-color: #4A2C40;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 40px;
+        position: sticky;
+        top: 0;
+    }
+    .logo{
+        font-size: 24px;
+        font-weight: bold;
+        color: #C9A227;
+    }
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: bold;
+    }
+    nav a:hover {
+        color: #C9A227;
+    }
+    /*===============================HERO SECTION====================*/
+    .hero {
+        background-image: url("https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9");
+        background-size: cover;
+        background-position: center;
+        height:90vh;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+    }
+    .hero-cotent {
+        background-color: rgba(74, 44, 64, 0.8);
+        padding: 40px;
+        border-radius: 10px;
+    }
+    .hero h1 {
+        font-size: 40px;
+    }
+    .btn{
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 25px;
+        background-color: #C9A227;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+    .btn:hover {
+        background-color: #a8821c;
+    }
+    /*=====================SECTIONS====================*/
+    section {
+        padding: 60px;
+    }
+    h2 {
+        text-align: center;
+        color: #4A2C40;
+    }
+    /*=======================ABOUT SECTION==================*/
+    .about{
+        text-align: center;
+    }
+    .about img {
+        width: 300px;
+        border-radius: 10px;
+        margin-top: 20px;
+    }
+    /*=========================SERVICE SECTION========================*/
+    .service-container {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+    }
+    .service-card {
+        background-color: white;
+        width: 280px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
+        text-align: center;
+    }
+    .service-card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+    .service-card h3 {
+        color: #4A2C40;
+    }
+    /*================================CONTACT SECTION==============================*/
+    .contact{
+        background-color: #FFFFFF;
+        text-align: center;
+    }
+
+    form{
+        max-width: 400px;
+        margin: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    input, textarea {
+        margin: 10px 0;
+        padding: 10px;
+        border-radius: 5px;
+        border: 1px solid #ccc;
+    }
+    button{
+        background-color: #C9A227;
+        color: white;
+        padding: 10px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    button:hover{
+        background-color: #a8821c;
+    }
+    /*=======================FOOTER==========================*/
+    footer {
+        background-color: #4A2C40;
+        color: white;
+        text-align: center;
+        padding: 15px;
+    }
+    /*================================RESPONSIVE DESIGN======================*/
+    @media (max-width: 768px) {
+        header {
+            flex-direction: column;
+        }
+        nav {
+            margin-top: 10px;
+        }
+        .hero h1 {
+            font-size: 28px;
+        }
+    }
+</style>
+</head>         
+
+        <body>
+            <!--HEADER-->
+            <header>
+                <div class="logo">LuxeGlow</div>
+                <nav>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+            </header>
+    
+
+<!--HERO SECTION--> 
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Glow With Confidence</h1>
+        <p>Luxury skincare and beauty treatments in Johannesburg</p>
+        <a href="services" class="btn">View Services</a>
+    </div>
+</section>
+
+<!--ABOUT SECTION-->
+<section class="about" id="about">
+    <h2>About LuxeGlow</h2>
+    <p> LuxeGlow Beauty Studio offers professional skincare treatments, facial, and beauty services designed to enhance your natural glow. We provide a relaxing, elegant environment for every client.</p>
+    <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03" alt="Beauty Treatment">
+</section>
+<!--SERVICES SECTION-->
+<section id="services">
+    <h2> Our Services</h2>
+
+    <div class="services-card">
+        <img src="https://image.unsplash.com/photo-1596462502278-27bfdc403348" alt="Facial Treatment">
+        <h3>Deep Cleansing Facial</h3>
+        <p>Professional facial treatment for clear and healthy skin.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f" alt="Makeup Service">
+        <h3>Makeup Application</h3>
+        <p>Elegant makeup for weddings, events, and special occasions.</p>
+    </div>
+    <div class="service-card">
+        <img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f" alt="Lash Styling">
+        <h3>Lash & Brow Styling</h3>
+        <p>Enhance your eyes with professional lash and brow treatments.</p>
+        </div>
+    </div>            
+</sections>
+
+<!--CONTACT SECTION-->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email:boipelo@luxeglow.com</p>
+    <p>Phone: +27 12 345 6789</p>
+    <p>Location: Calvinia Center, Johannesburg, South Africa</p>
+
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="Submit"> Send Message</button>
+    </form>
+</section>
+
+<footer>
+    2026 LuxeGlow Beauty Studio | All Rights Reserved
+</footer>
+</body>
+</html>
+
+        
+    
